@@ -789,11 +789,7 @@ Cuando sea necesario, incluye ejemplos o esquemas.
 -   **Caché:** almacenamiento temporal de información para reutilizarla.
 -   **IP forwarding:** reenvío de paquetes IP entre interfaces.
 -   **TTL:** tiempo de vida; en DNS indica durante cuánto tiempo puede
-    considerarse válida una respuesta almacenada en caché.
+    considerarse válida una respuesta almacenada en caché.  
+---------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-**Relación con los criterios de evaluación del RA8:** el tema aborda la
-instalación y configuración del hardware de la pasarela, la instalación
-y características del software de encaminamiento, la configuración de
-los clientes, el control del tráfico, los mecanismos de mejora del
-rendimiento, el reenvío entre interfaces, la comprobación de la
-conectividad y la publicación de servicios internos.
+**Licencia:** Lourdes Tamarit. Esta obra está bajo una licencia Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0).
