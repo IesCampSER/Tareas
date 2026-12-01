@@ -2,9 +2,6 @@
 
 ## **1. Introducción**
 
-> **Nota sobre los diagramas:** los cuatro esquemas de la carpeta `imagenes/` se han creado expresamente para estos apuntes y utilizan los ejemplos de direccionamiento del tema.
-
-
 En este tema vamos a estudiar cómo permitir que los equipos de una **red
 privada local (LAN)** puedan comunicarse con otras redes, especialmente
 con Internet, utilizando un dispositivo que actúa como pasarela.
@@ -84,7 +81,7 @@ Para ello necesitará:
 
 ### **3.1. Esquema de funcionamiento**
 
-![Esquema de una pasarela Linux entre la LAN privada e Internet](imagenes/01-pasarela-linux.png)
+![Esquema de una pasarela Linux entre la LAN privada e Internet](img/inter_01-pasarela-linux.png)
 
 
 [How To Setup A Linux Server: Linux Internet Gateway Server
@@ -225,7 +222,7 @@ permitir su comunicación entre redes.
 
 ### **6.1. NAT de salida o masquerading**
 
-![Funcionamiento del NAT de salida o masquerading](imagenes/02-nat-masquerading.png)
+![Funcionamiento del NAT de salida o masquerading](img/inter_02-nat-masquerading.png)
 
 
 En las redes domésticas y pequeñas empresas se utiliza habitualmente una
@@ -418,7 +415,7 @@ La duración de una respuesta DNS se controla mediante el parámetro TTL
 
 ### **8.2. Servidor proxy**
 
-![Recorrido de una petición a través de un proxy con caché](imagenes/03-proxy-cache.png)
+![Recorrido de una petición a través de un proxy con caché](img/inter_03-proxy-cache.png)
 
 
 Un **proxy** es un servidor intermediario entre los clientes de una red
@@ -552,7 +549,7 @@ puertos (port forwarding)** en el router o pasarela.
 
 ### **10.1. ¿Cómo funciona la redirección de puertos?**
 
-![Redirección de puertos mediante DNAT hacia un servidor interno](imagenes/04-redireccion-puertos-dnat.png)
+![Redirección de puertos mediante DNAT hacia un servidor interno](img/inter_04-redireccion-puertos-dnat.png)
 
 
 Supongamos que tenemos esta configuración:
