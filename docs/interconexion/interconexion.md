@@ -414,31 +414,20 @@ Cuando un alumno solicita una página web:
 3.  El servidor devuelve la información al proxy.
 4.  El proxy entrega la respuesta al navegador.
 
-[何为"代理服务器"？代理服务器的主要功能有哪些？ - 新闻公告 -
 Algunos proxies incorporan sistemas de caché. Si un contenido puede
 almacenarse y reutilizarse, el proxy puede servirlo directamente sin
 tener que descargarlo otra vez.
 
 ### **8.3. Ventajas y limitaciones**
 
-  -----------------------------------------------------------------------------
-  Mecanismo    Ventajas                      Limitaciones
-  ------------ ----------------------------- ----------------------------------
-  Caché DNS    Reduce consultas repetidas y  La información almacenada puede
-               agiliza la resolución de      caducar.
-               nombres.                      
+ 
+| Mecanismo | Ventajas | Limitaciones |
+| :--- | :--- | :--- |
+| Caché DNS | Reduce consultas repetidas y agiliza la resolución de nombres. | La información almacenada puede caducar. |
+| Proxy con caché | Puede reutilizar contenidos y centralizar el acceso web. | No todos los contenidos se pueden almacenar. |
+| Compresión | Reduce el volumen de datos transmitidos en determinados casos. | Consume recursos del sistema y no resulta útil para datos ya comprimidos. |
+| QoS | Permite priorizar determinados tipos de tráfico. | No aumenta el ancho de banda disponible. |
 
-  Proxy con    Puede reutilizar contenidos y No todos los contenidos se pueden
-  caché        centralizar el acceso web.    almacenar.
-
-  Compresión   Reduce el volumen de datos    Consume recursos del sistema y no
-               transmitidos en determinados  resulta útil para datos ya
-               casos.                        comprimidos.
-
-  QoS          Permite priorizar             No aumenta el ancho de banda
-               determinados tipos de         disponible.
-               tráfico.                      
-  -----------------------------------------------------------------------------
 
 ### **8.4. Escenarios de aplicación**
 
