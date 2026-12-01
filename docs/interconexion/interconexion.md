@@ -143,12 +143,12 @@ diferentes de la suya.
 
 En nuestro ejemplo, los clientes tendrán esta configuración:
 
-  Parámetro          Valor
-  ------------------ -------------------------
-  Dirección IP       192.168.20.10
-  Máscara            255.255.255.0
-  Puerta de enlace   192.168.20.1
-  DNS                Servidor DNS disponible
+|  Parámetro    |      Valor   |
+|  ------------------ | ------------------------- |
+|  Dirección IP     |  192.168.20.10|
+ | Máscara       |     255.255.255.0|
+ | Puerta de enlace |  192.168.20.1|
+|  DNS     |           Servidor DNS disponible|
 
 En Linux podemos consultar la puerta de enlace mediante:
 
@@ -219,7 +219,7 @@ permitir su comunicación entre redes.
 
 ### **6.1. NAT de salida o masquerading**
 
-![Funcionamiento del NAT de salida o masquerading](img/inter_02-nat-masquerading.png)
+![Funcionamiento del NAT de salida o masquerading](../../img/inter_02-nat-masquerading.png)
 
 
 En las redes domésticas y pequeñas empresas se utiliza habitualmente una
