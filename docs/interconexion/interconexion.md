@@ -286,18 +286,13 @@ de filtrado que permitan el tráfico necesario.
 Aunque suelen utilizarse conjuntamente, NAT y cortafuegos realizan
 funciones diferentes.
 
-  -----------------------------------------------------------------------
-  NAT                                     Cortafuegos
-  --------------------------------------- -------------------------------
-  Modifica direcciones IP y, en           Controla qué tráfico se permite
-  ocasiones, puertos.                     y cuál se bloquea.
 
-  Permite que equipos privados compartan  Protege la red frente a
-  una dirección pública.                  comunicaciones no autorizadas.
+| NAT | Cortafuegos |
+| :--- | :--- |
+| Modifica direcciones IP y, en ocasiones, puertos. | Controla qué tráfico se permite y cuál se bloquea. |
+| Permite que equipos privados compartan una dirección pública. | Protege la red frente a comunicaciones no autorizadas. |
+| Facilita la comunicación entre redes con direccionamiento diferente. | Aplica reglas de seguridad. |
 
-  Facilita la comunicación entre redes    Aplica reglas de seguridad.
-  con direccionamiento diferente.         
-  -----------------------------------------------------------------------
 
 ## **7. Control de acceso: el cortafuegos**
 
@@ -325,18 +320,13 @@ conexiones no autorizadas y permitir únicamente el tráfico necesario.
 
 Por ejemplo:
 
-  -----------------------------------------------------------------------
-  Tipo de tráfico                            Acción
-  ------------------------------------------ ----------------------------
-  Red privada → Internet                     Permitir
+| Tipo de tráfico | Acción |
+| :--- | :--- |
+| Red privada → Internet | Permitir |
+| Respuestas a conexiones iniciadas desde la red privada | Permitir |
+| Internet → red privada, conexiones nuevas | Denegar |
+| Internet → servidor interno publicado | Permitir solo el servicio autorizado |
 
-  Respuestas a conexiones iniciadas desde la Permitir
-  red privada                                
-
-  Internet → red privada, conexiones nuevas  Denegar
-
-  Internet → servidor interno publicado      Permitir solo el servicio
-                                             autorizado
 
   Acceso de administración desde equipos     Denegar
   desconocidos                               
