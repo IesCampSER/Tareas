@@ -526,7 +526,6 @@ Configuramos una regla para que todas las conexiones que lleguen a la
 dirección pública de la pasarela por el puerto TCP 80 se envíen al
 servidor `192.168.20.5`, puerto 80.
 
-[What Is Port Forwarding? Why You Need It and How It Works ---
 De esta forma, un usuario externo puede acceder al servidor web
 utilizando la dirección pública de la pasarela.
 
@@ -539,11 +538,13 @@ Consiste en modificar la dirección IP de destino de los paquetes.
 
 En nuestro ejemplo:
 
-  Antes de DNAT                        Después de DNAT
-  ------------------------------------ -----------------------
-  Destino: IP pública de la pasarela   Destino: 192.168.20.5
-  Puerto: 80                           Puerto: 80
-  Protocolo: TCP                       Protocolo: TCP
+  
+| Antes de DNAT | Después de DNAT |
+| :--- | :--- |
+| Destino: IP pública de la pasarela | Destino: 192.168.20.5 |
+| Puerto: 80 | Puerto: 80 |
+| Protocolo: TCP | Protocolo: TCP |
+
 
 También podemos modificar el puerto de destino.
 
