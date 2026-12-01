@@ -81,7 +81,7 @@ Para ello necesitará:
 
 ### **3.1. Esquema de funcionamiento**
 
-![Esquema de una pasarela Linux entre la LAN privada e Internet](../img/inter_01-pasarela-linux.png)
+![Esquema de una pasarela Linux entre la LAN privada e Internet](../../img/inter_01-pasarela-linux.png)
 
 
 [How To Setup A Linux Server: Linux Internet Gateway Server
