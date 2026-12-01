@@ -83,8 +83,6 @@ Para ello necesitará:
 
 ![Esquema de una pasarela Linux entre la LAN privada e Internet](../../img/inter_01-pasarela-linux.png)
 
-
-[How To Setup A Linux Server: Linux Internet Gateway Server
 La pasarela dispone de dos interfaces de red:
 
 -   **Interfaz LAN:** conectada a la red privada.
