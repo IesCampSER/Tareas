@@ -470,9 +470,6 @@ Esta tabla indica:
 Un ordenador puede disponer de tres o más interfaces y conectar varias
 redes diferentes.
 
-Por ejemplo:
-
-[Connecting Three Different Networks with a
 Para que la comunicación funcione:
 
 -   El router debe tener una interfaz conectada a cada red.
@@ -486,20 +483,14 @@ Para que la comunicación funcione:
 
 Es importante no confundir ambos conceptos.
 
-  -----------------------------------------------------------------------
-  Encaminamiento                       NAT
-  ------------------------------------ ----------------------------------
-  Decide por qué interfaz se envía un  Modifica direcciones IP y, en
-  paquete.                             algunos casos, puertos.
+ 
+| Encaminamiento | NAT |
+| :--- | :--- |
+| Decide por qué interfaz se envía un paquete. | Modifica direcciones IP y, en algunos casos, puertos. |
+| Permite comunicar redes diferentes. | Permite traducir direcciones entre redes. |
+| Consulta la tabla de rutas. | Utiliza reglas de traducción. |
+| No necesita modificar necesariamente las direcciones IP. | Modifica la información de direccionamiento traducida. |
 
-  Permite comunicar redes diferentes.  Permite traducir direcciones entre
-                                       redes.
-
-  Consulta la tabla de rutas.          Utiliza reglas de traducción.
-
-  No necesita modificar necesariamente Modifica la información de
-  las direcciones IP.                  direccionamiento traducida.
-  -----------------------------------------------------------------------
 
 ## **10. Publicar un servicio interno: redirección de puertos**
 
@@ -521,7 +512,7 @@ puertos (port forwarding)** en el router o pasarela.
 
 ### **10.1. ¿Cómo funciona la redirección de puertos?**
 
-![Redirección de puertos mediante DNAT hacia un servidor interno](img/inter_04-redireccion-puertos-dnat.png)
+![Redirección de puertos mediante DNAT hacia un servidor interno](../../img/inter_04-redireccion-puertos-dnat.png)
 
 
 Supongamos que tenemos esta configuración:
