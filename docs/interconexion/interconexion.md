@@ -49,14 +49,14 @@ router de la organización o vivienda.
 
 ### **Ejemplo de una red privada**
 
-En nuestro laboratorio podemos tener una red con esta configuración:
+Podemos tener una red con esta configuración:
 
-  Dispositivo            Dirección IP
-  ---------------------- ---------------
-  Pasarela               192.168.20.1
-  Equipo cliente 1       192.168.20.10
-  Equipo cliente 2       192.168.20.11
-  Servidor web interno   192.168.20.5
+ | Dispositivo       |     Dirección IP  |
+ | ------------------| ----------------- |
+ | Pasarela          |     192.168.20.1  |
+  Equipo cliente 1 |       192.168.20.10
+  Equipo cliente 2  |     192.168.20.11
+  Servidor web interno |  192.168.20.5
 
 Todos los equipos pertenecen a la red `192.168.20.0/24`.
 
