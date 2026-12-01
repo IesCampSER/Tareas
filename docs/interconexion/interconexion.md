@@ -103,10 +103,10 @@ Para montar una pasarela necesitaremos:
 
 Por ejemplo, en VirtualBox podemos configurar dos adaptadores de red:
 
-  Adaptador     Conexión            Dirección
-  ------------- ------------------- -----------------
-  Adaptador 1   NAT o red externa   DHCP
-  Adaptador 2   Red interna         192.168.20.1/24
+  | Adaptador  |   Conexión     |       Dirección   |
+  |------------| -------------------| -----------------|
+  | Adaptador 1 |  NAT o red externa |  DHCP |
+  | Adaptador 2  | Red interna |        192.168.20.1/24 |
 
 En Linux podemos consultar las interfaces disponibles mediante:
 
@@ -135,7 +135,6 @@ enviará los paquetes a la pasarela `192.168.20.1`.
 La pasarela consultará su tabla de rutas para decidir por qué interfaz
 debe enviar los paquetes.
 
-[How the Internet Works: Explained Simply for
 ### **4.1. Puerta de enlace predeterminada**
 
 La **puerta de enlace predeterminada** es la dirección IP del
