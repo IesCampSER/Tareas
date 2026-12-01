@@ -594,8 +594,6 @@ En algunos escenarios tenemos dos routers:
 En ese caso puede ser necesario configurar la redirección de puertos en
 ambos dispositivos.
 
-[networking - Webhosting on a "Double NAT" network behind Altice One
-Gateway - Super
 Si el primer router no reenvía el tráfico hacia el segundo, las
 conexiones externas nunca llegarán al servidor interno.
 
@@ -715,61 +713,33 @@ NAT. Por eso es importante realizar la prueba desde una red externa.
 
 ### **11.7. Diagnóstico de problemas**
 
-  -----------------------------------------------------------------------
-  Problema                             Posibles causas
-  ------------------------------------ ----------------------------------
-  El cliente no llega a la pasarela    Error de IP, máscara o adaptadores
-                                       de red.
+ 
+| Problema | Posibles causas |
+| :--- | :--- |
+| El cliente no llega a la pasarela | Error de IP, máscara o adaptadores de red. |
+| Llega a la pasarela, pero no a otras redes | Reenvío IP desactivado o rutas incorrectas. |
+| Hay conexión por IP, pero no funcionan los nombres | Problemas de DNS. |
+| Los clientes salen a Internet, pero no se accede al servidor interno | Error en DNAT, cortafuegos o ruta de retorno. |
+| El servidor interno recibe la petición, pero no responde | Servicio detenido, puerto incorrecto o cortafuegos del servidor. |
 
-  Llega a la pasarela, pero no a otras Reenvío IP desactivado o rutas
-  redes                                incorrectas.
-
-  Hay conexión por IP, pero no         Problemas de DNS.
-  funcionan los nombres                
-
-  Los clientes salen a Internet, pero  Error en DNAT, cortafuegos o ruta
-  no se accede al servidor interno     de retorno.
-
-  El servidor interno recibe la        Servicio detenido, puerto
-  petición, pero no responde           incorrecto o cortafuegos del
-                                       servidor.
-  -----------------------------------------------------------------------
 
 ## **12. Resumen de conceptos**
 
-  -----------------------------------------------------------------------
-  Concepto               Función
-  ---------------------- ------------------------------------------------
-  Pasarela o gateway     Conecta redes diferentes.
 
-  Puerta de enlace       Router al que un equipo envía el tráfico
-  predeterminada         destinado a otras redes.
+| Concepto | Función |
+| :--- | :--- |
+| Pasarela o gateway | Conecta redes diferentes. |
+| Puerta de enlace predeterminada | Router al que un equipo envía el tráfico destinado a otras redes. |
+| Encaminamiento (routing) | Decide por dónde se envían los paquetes. |
+| Reenvío IP | Permite que un equipo Linux reenvíe paquetes entre interfaces. |
+| NAT | Traduce direcciones IP. |
+| Masquerading | NAT de salida que utiliza la dirección de la interfaz externa. |
+| Cortafuegos (firewall) | Controla qué tráfico se permite y cuál se bloquea. |
+| Proxy | Servidor intermediario entre clientes y servidores. |
+| Caché | Almacena temporalmente información para reutilizarla. |
+| DNAT | Modifica la dirección IP de destino. |
+| Redirección de puertos | Envía conexiones recibidas en un puerto hacia un servicio interno. |
 
-  Encaminamiento         Decide por dónde se envían los paquetes.
-  (routing)              
-
-  Reenvío IP             Permite que un equipo Linux reenvíe paquetes
-                         entre interfaces.
-
-  NAT                    Traduce direcciones IP.
-
-  Masquerading           NAT de salida que utiliza la dirección de la
-                         interfaz externa.
-
-  Cortafuegos (firewall) Controla qué tráfico se permite y cuál se
-                         bloquea.
-
-  Proxy                  Servidor intermediario entre clientes y
-                         servidores.
-
-  Caché                  Almacena temporalmente información para
-                         reutilizarla.
-
-  DNAT                   Modifica la dirección IP de destino.
-
-  Redirección de puertos Envía conexiones recibidas en un puerto hacia un
-                         servicio interno.
-  -----------------------------------------------------------------------
 
 ## **13. Actividades de repaso**
 
