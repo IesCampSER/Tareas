@@ -245,8 +245,6 @@ Quiere acceder a un servidor de Internet.
 5.  La pasarela identifica la conexión y entrega la respuesta al
     ordenador original.
 
-[IPv4 Addressing and Subnetting Fundamentals \| by Adem Dikkaya \| Apr,
-2026 \|
 De esta forma, varios equipos de la red privada pueden compartir una
 misma conexión a Internet.
 
