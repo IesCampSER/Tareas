@@ -389,8 +389,6 @@ sin tener que realizar una nueva consulta externa.
 La duración de una respuesta DNS se controla mediante el parámetro TTL
 (*Time To Live*).
 
-[Panduan Dasar DNS untuk Pemula: Pengertian, Fungsi, dan Cara Kerjanya
-\| Basis Pengetahuan
 **Ventajas de la caché:**
 
 -   Reduce las consultas repetidas.
@@ -400,7 +398,7 @@ La duración de una respuesta DNS se controla mediante el parámetro TTL
 
 ### **8.2. Servidor proxy**
 
-![Recorrido de una petición a través de un proxy con caché](img/inter_03-proxy-cache.png)
+![Recorrido de una petición a través de un proxy con caché](../../img/inter_03-proxy-cache.png)
 
 
 Un **proxy** es un servidor intermediario entre los clientes de una red
