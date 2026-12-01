@@ -30,12 +30,12 @@ educativos y empresas.
 
 Los rangos de direcciones IPv4 privadas son:
 
-  Rango privado    Ejemplo
-  ---------------- --------------
-  10.0.0.0/8       10.0.0.10
-  172.16.0.0/12    172.16.5.20
-  192.168.0.0/16   192.168.20.7
-
+  | Rango privado  |  Ejemplo |
+  | ---------------| -------------- |
+  | 10.0.0.0/8     |  10.0.0.10     |
+  172.16.0.0/12  |  172.16.5.20  
+  192.168.0.0/16 |  192.168.20.7  
+ 
 Estas direcciones no se encaminan directamente por Internet. Por eso,
 los equipos que utilizan direcciones privadas necesitan algún mecanismo
 para comunicarse con redes públicas.
