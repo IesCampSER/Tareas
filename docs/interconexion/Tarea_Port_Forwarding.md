@@ -6,7 +6,7 @@ Durante el curso hemos configurado distintos servicios de red. Si queremos que u
 
 En esta práctica configuraremos la **redirección de puertos (Port Forwarding o NAT)** para permitir el acceso desde el exterior a un servicio instalado en un equipo de nuestra red privada.
 
-## 1. Escenario de red  
+## Escenario de red  
 
 ![Esquema de red de ejemplo](../../img/interT_esquema_red.png)  
 
@@ -15,10 +15,6 @@ En esta práctica configuraremos la **redirección de puertos (Port Forwarding o
 
 > **Importante:** las pantallas, los nombres de los menús y la forma de introducir los datos cambian según la marca y el modelo del router. Las imágenes de esta práctica muestran un único ejemplo de router. En vuestro domicilio debéis localizar la opción equivalente en vuestro propio router. Puede aparecer como *Port Forwarding*, *Redirección de puertos*, *NAT*, *Servidor virtual* o *Virtual Server*.
 
-## 1. Escenario de red
-
-Imaginad que tenemos varios equipos conectados a nuestro router doméstico. Uno de ellos ejecuta un servidor web y queremos que se pueda acceder a él desde Internet.
-
 El router tiene dos interfaces:
 
 - **Interfaz WAN:** conectada al proveedor de Internet. Es la interfaz por la que llegan las conexiones desde el exterior.
@@ -26,15 +22,13 @@ El router tiene dos interfaces:
 
 El objetivo es que una petición que llegue desde Internet a la dirección IP pública del router y a un puerto determinado sea redirigida a la dirección IP privada y al puerto del servidor correspondiente.
 
-![Esquema de red de ejemplo](../../img/interT_esquema_red.png)
-
-En el esquema original se utilizan dos routers para simular Internet y la red doméstica. Si se dispone de dos routers, se puede reproducir ese escenario. Si solo se dispone de un router, este será el router doméstico y la red exterior se simulará mediante un equipo conectado desde otra red.
+Si solo se dispone de un router en casa, en la red de casa estará el equipo que tiene el servicio configurado y la red exterior será un equipo conectado desde otra red.
 
 Los equipos y direcciones del esquema son únicamente un ejemplo. En vuestra casa tendréis que utilizar las direcciones IP reales de vuestra red.
 
-## 2. Antes de configurar la redirección
+## 1. Escenario de ejemplo
 
-Antes de crear la regla, debemos conocer los siguientes datos:
+Para este ejemplo hemos utilizado las siguientes direcciones:  
 
 1. **Dirección IP privada del servidor:** es la dirección del equipo de nuestra red local donde está instalado el servicio. En el ejemplo utilizaremos `192.168.0.8`.
 2. **Puerto del servicio:** es el puerto TCP o UDP en el que escucha el servicio. Para un servidor web HTTP utilizaremos TCP 80.
@@ -52,13 +46,13 @@ En el ejemplo de esta práctica:
 | IP privada del servidor | `192.168.0.8` |
 | Puerto interno del servidor | 80 |
 
-## 3. Configuración en el router doméstico
+## 2. Configuración en el router doméstico
 
 Accedemos a la página de administración del router desde un navegador. La dirección de acceso, el usuario y la contraseña dependen del router y de la configuración del proveedor.
 
 En primer lugar, localizamos la dirección IP asignada a la interfaz WAN o de Internet. 
 
-### 3.1. Localizar la opción de redirección de puertos
+### 2.1. Localizar la opción de redirección de puertos
 
 En el ejemplo utilizado, la opción se encuentra en:
 
@@ -73,7 +67,7 @@ En otros routers puede encontrarse en apartados como:
 - Servidores virtuales.
 - Firewall / Reglas NAT.
 
-### 3.2. Crear una regla
+### 2.2. Crear una regla
 
 Añadimos una nueva regla para el servidor web. Introducimos los datos siguientes:
 
@@ -93,7 +87,7 @@ En general, el puerto externo y el puerto interno pueden ser diferentes. Por eje
 
 `http://IP_PUBLICA:8080`
 
-## 4. Comprobar el funcionamiento
+## 3. Comprobar el funcionamiento
 
 Para comprobar la regla debemos realizar la conexión **desde fuera de nuestra red local**.
 
