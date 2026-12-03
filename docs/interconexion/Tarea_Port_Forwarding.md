@@ -49,9 +49,7 @@ En el ejemplo de esta práctica:
 
 Accedemos a la página de administración del router desde un navegador. La dirección de acceso, el usuario y la contraseña dependen del router y de la configuración del proveedor.
 
-En primer lugar, localizamos la dirección IP asignada a la interfaz WAN o de Internet. En la imagen se muestra un ejemplo de la información de estado de un router.
-
-**Las pantallas de vuestro router pueden ser diferentes. No tenéis que encontrar exactamente las mismas imágenes, sino la opción que permita crear una redirección de puertos.**
+En primer lugar, localizamos la dirección IP asignada a la interfaz WAN o de Internet. 
 
 ### 3.1. Localizar la opción de redirección de puertos
 
