@@ -6,6 +6,8 @@ Durante el curso hemos configurado distintos servicios de red. Si queremos que u
 
 En esta práctica configuraremos la **redirección de puertos (Port Forwarding o NAT)** para permitir el acceso desde el exterior a un servicio instalado en un equipo de nuestra red privada.
 
+## Alternativa 1. Realizar la práctica en el router de casa  
+
 > **Importante:** las pantallas, los nombres de los menús y la forma de introducir los datos cambian según la marca y el modelo del router. Las imágenes de esta práctica muestran un único ejemplo de router. En vuestro domicilio debéis localizar la opción equivalente en vuestro propio router. Puede aparecer como *Port Forwarding*, *Redirección de puertos*, *NAT*, *Servidor virtual* o *Virtual Server*.
 
 ## 1. Escenario de red
@@ -112,7 +114,7 @@ También hay que tener en cuenta que algunos proveedores utilizan CG-NAT o no as
 
 ---
 
-## 5. Alternativa: realizar la práctica con un router virtual MikroTik
+## Alternativa 2: realizar la práctica con un router virtual MikroTik
 
 Si no podéis configurar el router de vuestra casa, podéis realizar la práctica utilizando un router virtual MikroTik en VirtualBox.
 
@@ -123,7 +125,7 @@ En este escenario se utiliza una máquina MikroTik con dos interfaces de red:
 
 Los equipos virtuales de la red local se conectan a la misma red interna. El router MikroTik será el único equipo con dos adaptadores de red.
 
-### 5.1. Escenario de ejemplo
+### 1. Escenario de ejemplo
 
 | Equipo | Dirección IP | Función |
 |---|---:|---|
@@ -138,7 +140,7 @@ La red interna del ejemplo es `192.168.1.0/24`. Se configuran los equipos virtua
 
 ![Configuración de red y terminal MikroTik](../../img/interT_mikrotik_red_y_terminal.png)  
 
-### 5.2. Crear las reglas de redirección en MikroTik  
+### 2. Crear las reglas de redirección en MikroTik  
 
 Podemos acceder a MikroTik desde su interfaz web de gestión (WebFig) y abrir el apartado **Terminal**, o conectarnos directamente mediante SSH.
 
@@ -172,7 +174,7 @@ En WebFig, las reglas aparecerán en **IP → Firewall → NAT**.
 
 ![Reglas de redirección en MikroTik](../../img/interT_mikrotik_webfig.png)
 
-### 5.3. Comprobar las conexiones
+### 3. Comprobar las conexiones
 
 Desde el PC Windows situado en la red exterior (`10.0.0.107`), probamos los servicios utilizando la dirección IP de la interfaz WAN de MikroTik y el puerto externo configurado:
 
@@ -188,12 +190,12 @@ Para comprobar HTTP, introducimos `http://10.0.0.149:8081` en el navegador. Para
 
 ---
 
-## 6. Trabajo que hay que entregar
+## Trabajo que hay que entregar
 
 Realizad la configuración utilizando **una de las dos opciones**:
 
 - **Opción A: router doméstico.** Configurad una regla de redirección de puertos en vuestro router para permitir el acceso desde el exterior a uno de los servicios instalados durante el curso.
-- **Opción B: router virtual MikroTik.** Reproducid el escenario del apartado 5 y configurad las reglas de redirección indicadas.
+- **Opción B: router virtual MikroTik.** Reproducid el escenario del apartado **Alternativa 2** y configurad las reglas de redirección indicadas.
 
 Entregad un documento o archivo PDF que incluya:
 
