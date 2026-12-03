@@ -19,7 +19,7 @@ El router tiene dos interfaces:
 
 El objetivo es que una petición que llegue desde Internet a la dirección IP pública del router y a un puerto determinado sea redirigida a la dirección IP privada y al puerto del servidor correspondiente.
 
-![Esquema de red de ejemplo](../../interT_port_forwarding_recursos/esquema_red.png)
+![Esquema de red de ejemplo](../../img/interT_port_forwarding_recursos/esquema_red.png)
 
 En el esquema original se utilizan dos routers para simular Internet y la red doméstica. Si se dispone de dos routers, se puede reproducir ese escenario. Si solo se dispone de un router, este será el router doméstico y la red exterior se simulará mediante un equipo conectado desde otra red.
 
