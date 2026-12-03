@@ -59,7 +59,7 @@ En el ejemplo utilizado, la opción se encuentra en:
 
 **Forwarding → Virtual Servers**
 
-![Menú Virtual Servers](port_forwarding_recursos/menu_virtual_servers.png)
+![Menú Virtual Servers](../../img/interT_menu_virtual_servers.png)
 
 En otros routers puede encontrarse en apartados como:
 
@@ -80,7 +80,7 @@ Añadimos una nueva regla para el servidor web. Introducimos los datos siguiente
 | Protocol / Protocolo | `TCP` | Protocolo utilizado por HTTP |
 | Status / Estado | `Enabled` | Regla habilitada |
 
-![Ejemplo de regla Virtual Server](port_forwarding_recursos/regla_virtual_server.png)
+![Ejemplo de regla Virtual Server](../../img/interT_regla_virtual_server.png)
 
 Guardamos los cambios. A partir de ese momento, las conexiones que lleguen desde Internet a la IP pública del router por el puerto TCP 80 se enviarán al equipo `192.168.0.8`, puerto 80.
 
@@ -138,7 +138,7 @@ Los equipos virtuales de la red local se conectan a la misma red interna. El rou
 
 La red interna del ejemplo es `192.168.1.0/24`. Configurad los equipos virtuales con el adaptador de red en modo **Red interna** y seleccionad el mismo nombre de red. El router MikroTik tendrá, además, el adaptador conectado a la red puente.
 
-![Configuración de red y terminal MikroTik](port_forwarding_recursos/mikrotik_red_y_terminal.png)
+![Configuración de red y terminal MikroTik](../../img/interT_mikrotik_red_y_terminal.png)
 
 ### 5.2. Crear las reglas de redirección en MikroTik
 
@@ -168,7 +168,7 @@ Estas reglas indican a MikroTik que las conexiones TCP que lleguen a los puertos
 
 En WebFig, las reglas aparecerán en **IP → Firewall → NAT**.
 
-![Reglas de redirección en MikroTik](port_forwarding_recursos/mikrotik_reglas_y_webfig.png)
+![Reglas de redirección en MikroTik](../../img/interT_mikrotik_reglas_y_webfig.png)
 
 ### 5.3. Comprobar las conexiones
 
@@ -182,7 +182,7 @@ Desde el PC Windows situado en la red exterior (`10.0.0.107`), probamos los serv
 
 Para comprobar HTTP, introducimos `http://10.0.0.149:8081` en el navegador. Para FTP, utilizamos un cliente FTP como FileZilla indicando el servidor `10.0.0.149` y el puerto `2121`. Para RDP, nos conectamos a `10.0.0.149:3389`.
 
-![Pruebas de conexión desde la red exterior](port_forwarding_recursos/mikrotik_pruebas.png)
+![Pruebas de conexión desde la red exterior](../../img/interT_mikrotik_pruebas.png)
 
 ---
 
