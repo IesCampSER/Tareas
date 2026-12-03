@@ -134,13 +134,15 @@ Los equipos virtuales de la red local se conectan a la misma red interna. El rou
 | Equipo Ubuntu | `192.168.1.99` | Servidor FTP, TCP 21 |
 | Equipo Windows | `192.168.1.98` | Escritorio remoto, TCP 3389 |
 
-La red interna del ejemplo es `192.168.1.0/24`. Configurad los equipos virtuales con el adaptador de red en modo **Red interna** y seleccionad el mismo nombre de red. El router MikroTik tendrá, además, el adaptador conectado a la red puente.
+La red interna del ejemplo es `192.168.1.0/24`. Se configuran los equipos virtuales con el adaptador de red en modo **Red interna** y se selecciona el mismo nombre de red. El router MikroTik tendrá, además, el adaptador conectado a la red puente.
 
-![Configuración de red y terminal MikroTik](../../img/interT_mikrotik_red_y_terminal.png)
+![Configuración de red y terminal MikroTik](../../img/interT_mikrotik_red_y_terminal.png)  
 
-### 5.2. Crear las reglas de redirección en MikroTik
+### 5.2. Crear las reglas de redirección en MikroTik  
 
 Podemos acceder a MikroTik desde su interfaz web de gestión (WebFig) y abrir el apartado **Terminal**, o conectarnos directamente mediante SSH.
+
+![Configuración de red y terminal MikroTik](../../img/interT_mikrotik_red_y_terminal2.png)  
 
 Introducimos los siguientes comandos:
 
@@ -164,9 +166,11 @@ ip firewall nat add chain=dstnat protocol=tcp dst-port=3389 action=dst-nat to-ad
 
 Estas reglas indican a MikroTik que las conexiones TCP que lleguen a los puertos externos indicados deben enviarse a la dirección IP y al puerto del equipo interno correspondiente.
 
+![Reglas de redirección en MikroTik](../../img/interT_mikrotik_reglas.png)  
+
 En WebFig, las reglas aparecerán en **IP → Firewall → NAT**.
 
-![Reglas de redirección en MikroTik](../../img/interT_mikrotik_reglas_y_webfig.png)
+![Reglas de redirección en MikroTik](../../img/interT_mikrotik_webfig.png)
 
 ### 5.3. Comprobar las conexiones
 
