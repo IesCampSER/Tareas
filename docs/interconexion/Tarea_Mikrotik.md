@@ -12,7 +12,7 @@ La máquina que vamos a utilizar es **MikroTik RouterOS CHR**. Tienes disponible
 
 Una vez importada, el usuario es `admin` y la contraseña se deja en blanco.
 
-![Terminal del router MikroTik](../../inter_terminal-mikrotik.png)
+![Terminal del router MikroTik](../../img/inter_terminal-mikrotik.png)
 
 Si has llegado a esta pantalla, ya estás en la terminal del router.
 
@@ -26,13 +26,13 @@ print
 
 En el ejemplo aparecen dos tarjetas de red porque el router ya está configurado. En vuestro caso, inicialmente solo aparecerá una.
 
-![Direcciones IP de las interfaces](../../inter_direcciones-ip.png)
+![Direcciones IP de las interfaces](../../img/inter_direcciones-ip.png)
 
 Cuando veas la IP que tiene tu router, ya puedes acceder a él desde el navegador. La IP que haya obtenido dependerá de cómo tengas configurado el adaptador de red de la máquina virtual en VirtualBox. Si lo tienes en modo puente, habrá recibido una IP de la red de tu casa.
 
 En el ejemplo, la IP es `192.168.10.237`. Al introducirla en el navegador aparece la pantalla de configuración rápida del router.
 
-![Pantalla de configuración rápida de MikroTik](../../inter_quick-set-webfig.png)
+![Pantalla de configuración rápida de MikroTik](../../img/inter_quick-set-webfig.png)
 
 En la parte superior derecha aparecen varios modos de configuración:
 
