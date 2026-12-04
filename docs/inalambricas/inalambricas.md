@@ -502,14 +502,3 @@ Para instalar y configurar correctamente una red Wi-Fi es necesario conocer:
 
 Una instalación correcta no consiste únicamente en conseguir que los dispositivos se conecten: también hay que garantizar una cobertura adecuada, un funcionamiento estable y unas comunicaciones seguras.
 
-## 10. Relación con los criterios de evaluación
-
-| Criterio | Contenidos del tema |
-|---|---|
-| a) Se ha instalado un punto de acceso inalámbrico dentro de una red local. | Apartados 2 y 4. |
-| b) Se han reconocido los protocolos, modos de funcionamiento y principales parámetros de configuración del punto de acceso. | Apartados 2, 3 y 4. |
-| c) Se ha seleccionado la configuración más idónea sobre diferentes escenarios de prueba. | Apartados 4.3 y 6. |
-| d) Se ha establecido un mecanismo adecuado de seguridad para las comunicaciones inalámbricas. | Apartado 5. |
-| e) Se han usado varios tipos de dispositivos y adaptadores inalámbricos para comprobar la cobertura. | Apartado 6. |
-| f) Se ha instalado un router inalámbrico con conexión en red pública y servicios inalámbricos de red local. | Apartado 7. |
-| g) Se ha configurado y probado el router desde los ordenadores de la red local. | Apartado 8. |
