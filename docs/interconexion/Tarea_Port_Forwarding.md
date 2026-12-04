@@ -1,4 +1,4 @@
-# Configuración del router para acceder a los servidores de nuestra red
+# Configuración del router para acceder a los servidores de nuestra red. Port Forwarding  
 
 ## Objetivo
 
