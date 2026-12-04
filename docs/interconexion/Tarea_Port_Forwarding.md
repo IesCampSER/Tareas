@@ -205,4 +205,6 @@ Entregad un documento o archivo PDF que incluya:
 4. Una captura que demuestre que se puede acceder al servicio desde la red exterior.
 5. Una breve explicación de qué hace la regla configurada: desde qué IP/puerto llega la conexión y a qué IP/puerto se redirige.
 
-Si no podéis realizar la prueba desde el exterior por las características de vuestra conexión doméstica (por ejemplo, CG-NAT), indicadlo en la entrega y aportad las capturas de la configuración realizada. No afirméis que la conexión funciona si no habéis podido comprobarla.
+Si no podéis realizar la prueba desde el exterior por las características de vuestra conexión doméstica (por ejemplo, CG-NAT), indicadlo en la entrega y aportad las capturas de la configuración realizada. No afirméis que la conexión funciona si no habéis podido comprobarla.  
+
+**Licencia:** Lourdes Tamarit. Esta obra está bajo una licencia Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0).
