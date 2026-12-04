@@ -80,4 +80,6 @@ Esta máquina virtual tiene que poder salir a Internet a través del router que 
 
 **Nota:** Con este ejercicio estamos simulando el escenario más común: una red privada que se conecta con una red pública (Internet). En nuestro caso, la red privada es la red interna de VirtualBox y la red «pública» es la red externa, que corresponde a la red de nuestra casa.
 
-Como la red de casa tiene salida a Internet, a nuestra red de VirtualBox le deben llegar los parámetros necesarios para que también pueda conectarse: puerta de enlace y DNS.
+Como la red de casa tiene salida a Internet, a nuestra red de VirtualBox le deben llegar los parámetros necesarios para que también pueda conectarse: puerta de enlace y DNS.  
+
+**Licencia:** Lourdes Tamarit. Esta obra está bajo una licencia Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0).
