@@ -11,7 +11,7 @@ En esta práctica configuraremos la **redirección de puertos (Port Forwarding o
 ![Esquema de red de ejemplo](../../img/interT_esquema_red.png)  
 
 
-## Alternativa 1. Realizar la práctica en el router de casa.  
+# Alternativa 1. Realizar la práctica en el router de casa.  
 NO RECOMENDADO SI NO ESTÁIS MUY SEGUROS DE LO QUE HACÉIS. Revertid los cambios nada más finalizar la tarea 
 
 > **Importante:** las pantallas, los nombres de los menús y la forma de introducir los datos cambian según la marca y el modelo del router. Las imágenes de esta práctica muestran un único ejemplo de router. En vuestro domicilio debéis localizar la opción equivalente en vuestro propio router. Puede aparecer como *Port Forwarding*, *Redirección de puertos*, *NAT*, *Servidor virtual* o *Virtual Server*.
@@ -114,7 +114,7 @@ También hay que tener en cuenta que algunos proveedores utilizan CG-NAT o no as
 
 ---
 
-## Alternativa 2: realizar la práctica con un router virtual MikroTik
+# Alternativa 2: realizar la práctica con un router virtual MikroTik
 
 Si no podéis configurar el router de vuestra casa, podéis realizar la práctica utilizando un router virtual MikroTik en VirtualBox.
 
