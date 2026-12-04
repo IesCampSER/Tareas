@@ -32,7 +32,7 @@ Cuando veas la IP que tiene tu router, ya puedes acceder a él desde el navegado
 
 En el ejemplo, la IP es `192.168.10.237`. Al introducirla en el navegador aparece la pantalla de configuración rápida del router.
 
-![Pantalla de configuración rápida de MikroTik](../../img/inter_quick-set-webfig.png)
+![Pantalla de configuración rápida de MikroTik](../../img/inter_QuickSet.png)
 
 En la parte superior derecha aparecen varios modos de configuración:
 
